@@ -17,8 +17,14 @@ Mac OS X: 64 bit
 Download the Eclipse Installer from http://www.eclipse.org/downloads
 Start the Eclipse executable
 
+
+
 Select the package to install
-![Select the package to install](/home/oscar.garcia/Baixades/InstalEclipse02)
+
+
+
 Select the installation folder
+
+
 
 Launch Eclipse
