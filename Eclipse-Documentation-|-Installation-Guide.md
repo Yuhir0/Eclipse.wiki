@@ -4,7 +4,7 @@ The Eclipse Requirements are:
 
 **Hardware:**
 * RAM: min 1GB
-* Disk: menys 1GB
+* Disk: < 1GB
 * CPU: A decent dual/quadcore CPU
 
 **Software:**
