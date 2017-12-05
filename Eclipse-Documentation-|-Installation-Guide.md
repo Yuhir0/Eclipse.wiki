@@ -14,15 +14,15 @@ Mac OS X: 64 bit
 
 ## Installation
 
-Download the Eclipse Installer from http://www.eclipse.org/downloads
+1. Download the Eclipse Installer from http://www.eclipse.org/downloads
 
-Start the Eclipse executable
+2. Start the Eclipse executable
 
-Select the package to install
+3. Select the package to install
 ![First Step](https://github.com/Yuhir0/Eclipse/blob/master/InstalEclipse01.png?raw=true)
 
-Select the installation folder
+4. Select the installation folder
 ![Second Step](https://github.com/Yuhir0/Eclipse/blob/master/InstalEclipse02.png?raw=true)
 
-Launch Eclipse
+5. Launch Eclipse
 ![Second Step](https://github.com/Yuhir0/Eclipse/blob/master/InstalEclipse03.png?raw=true)
