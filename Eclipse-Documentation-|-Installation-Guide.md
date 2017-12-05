@@ -18,7 +18,7 @@ Mac OS X: 64 bit
 
 **2.** Start the Eclipse executable
 
-**3.** Select the package to install
+**3.** Select the Eclipse IDE for Java Developers package to install
 ![First Step](https://github.com/Yuhir0/Eclipse/blob/master/InstalEclipse01.png?raw=true)
 
 **4.** Select the installation folder
