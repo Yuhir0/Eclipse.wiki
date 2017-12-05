@@ -3,14 +3,14 @@
 The Eclipse Requirements are:
 
 **Hardware:**
-RAM: min 1GB
-Disk: menys 1GB
-CPU: A decent dual/quadcore CPU
+* RAM: min 1GB
+* Disk: menys 1GB
+* CPU: A decent dual/quadcore CPU
 
 **Software:**
-Linux: 32 bit | 64 bit
-Windows: 32 bit | 64 bit
-Mac OS X: 64 bit
+* Linux: 32 bit | 64 bit
+* Windows: 32 bit | 64 bit
+* Mac OS X: 64 bit
 
 ## Installation
 
