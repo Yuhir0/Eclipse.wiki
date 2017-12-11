@@ -3,7 +3,8 @@ Press the Debug button.
 
 ![First Step](https://github.com/Yuhir0/Eclipse/blob/master/Debug01.png?raw=true)
 
-These 2 arrows functions are for 
+These 2 arrows functions are for:
+
 ![Step Into Buton](https://github.com/Yuhir0/Eclipse/blob/master/Debug02.png?raw=true) Step into: You can enter on the function.
 
 ![Step Over Buton](https://github.com/Yuhir0/Eclipse/blob/master/Debug03.png?raw=true) Step over: You can jump line per line without entering into the functions.
