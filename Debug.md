@@ -17,3 +17,5 @@ With Ctrl + R you can run the program normally at the line on your cursor is sel
 At variable window shows the variables.
 
 ![Finaly](https://github.com/Yuhir0/Eclipse/blob/master/Debug06.png?raw=true)
+
+[<-- Previus: Running Eclipse](https://github.com/Yuhir0/Eclipse/wiki/Running-Eclipse) | [Next: Linter -->](https://github.com/Yuhir0/Eclipse/wiki/Linter)
