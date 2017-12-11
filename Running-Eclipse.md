@@ -9,3 +9,5 @@
 
 ## If Eclipse don't work
 **1.**
+
+[<-- Previous: Instalation Gide](https://github.com/Yuhir0/Eclipse/wiki) [Next: -->](https://github.com/Yuhir0/Eclipse/wiki)
