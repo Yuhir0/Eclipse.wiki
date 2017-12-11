@@ -26,3 +26,5 @@ And it will shows a windows with something like this
 For example, the second resource says the function must have a more readable name
 
 ![Third Step](https://github.com/Yuhir0/Eclipse/blob/master/UsingLinter03.png?raw=true)
+
+[<-- Previus: Debug](https://github.com/Yuhir0/Eclipse/wiki/Debug) | [Next: Python on Eclipse -->](https://github.com/Yuhir0/Eclipse/wiki/Python-on-Eclipse)
