@@ -18,4 +18,4 @@ At variable window shows the variables.
 
 ![Finaly](https://github.com/Yuhir0/Eclipse/blob/master/Debug06.png?raw=true)
 
-[<-- Previus: Running Eclipse](https://github.com/Yuhir0/Eclipse/wiki/Running-Eclipse) | [Next: Linter -->](https://github.com/Yuhir0/Eclipse/wiki/Linter)
+[<-- Previous: Running Eclipse](https://github.com/Yuhir0/Eclipse/wiki/Running-Eclipse) | [Next: Linter -->](https://github.com/Yuhir0/Eclipse/wiki/Linter)
