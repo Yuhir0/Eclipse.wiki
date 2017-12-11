@@ -14,4 +14,4 @@ Go to menu Window -> Preference -> Java -> Compiler and select the most recent v
 Go to menu Window -> Preference -> Run/Debug -> Viw Management and select Java 
 ![First Step](https://github.com/Yuhir0/Eclipse/blob/master/RunningEclipse04.png?raw=true)
 
-[<-- Previous: Instalation Gide](https://github.com/Yuhir0/Eclipse/wiki) | [Next:Create Project -->](https://github.com/Yuhir0/Eclipse/wiki/Create-Project)
+[<-- Previous: Instalation Guide](https://github.com/Yuhir0/Eclipse/wiki) | [Next:Create Project -->](https://github.com/Yuhir0/Eclipse/wiki/Create-Project)
