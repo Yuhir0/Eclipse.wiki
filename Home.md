@@ -1,4 +1,4 @@
-# Instalation guide
+# Instalation Guide
 ## Requirements
 
 The Eclipse Requirements are:
