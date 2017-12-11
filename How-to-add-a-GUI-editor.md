@@ -31,4 +31,4 @@ Also, you can open programs with WindowBuilder with right click on the program a
 
 ![Fourth Step](https://github.com/Yuhir0/Eclipse/blob/master/GUI07.png?raw=true)
 
-[<-- Previus: Python on Eclipse](https://github.com/Yuhir0/Eclipse/wiki/Python-on-Eclipse)
+[<-- Previous: Python on Eclipse](https://github.com/Yuhir0/Eclipse/wiki/Python-on-Eclipse)
