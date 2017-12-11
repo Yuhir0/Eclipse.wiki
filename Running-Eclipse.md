@@ -31,4 +31,6 @@ Go to menu Window -> Preference -> Run/Debug -> Viw Management and select Java
 
 ![Third Step](https://github.com/Yuhir0/Eclipse/blob/master/CreateNewProjectEclipse03.png?raw=true)
 
+We can create, delete, immport and export files and projects.
+
 [<-- Previous: Instalation Guide](https://github.com/Yuhir0/Eclipse/wiki) | [Next: Debug -->](https://github.com/Yuhir0/Eclipse/wiki/Create-Project)
