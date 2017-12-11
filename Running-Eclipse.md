@@ -8,6 +8,6 @@
 ![First Step](https://github.com/Yuhir0/Eclipse/blob/master/RunningEclipse03.png?raw=true)
 
 ## If Eclipse don't work
-**1.**
+**1.** Go to menu
 
 [<-- Previous: Instalation Gide](https://github.com/Yuhir0/Eclipse/wiki) [Next: -->](https://github.com/Yuhir0/Eclipse/wiki)
