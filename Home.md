@@ -28,4 +28,4 @@ The Eclipse Requirements are:
 **5.** Launch Eclipse
 ![Second Step](https://github.com/Yuhir0/Eclipse/blob/master/InstalEclipse03.png?raw=true)
 
-[Next: Runing Eclipse -->](https://github.com/Yuhir0/Eclipse/wiki/Runing Eclipse)
+[Next: Running Eclipse -->](https://github.com/Yuhir0/Eclipse/wiki/Running-Eclipse)
