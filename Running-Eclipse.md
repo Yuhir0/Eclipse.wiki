@@ -1,4 +1,3 @@
-# Running Eclipse
 ## Open Eclipse
 **1.** When you run the Eclipse program, it shows this window to choose the workspace.
 
