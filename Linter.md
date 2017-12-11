@@ -1,1 +1,15 @@
+With a linter plugin you can search errors at the code and optimize it.
+When you have the linter plugin it will help you to learn and reading the programming language.
+
 ## Linter Instalation
+
+Let’s install the linter plugin [SonarLint](https://www.sonarlint.org/eclipse/index.html)
+
+![First Step](https://github.com/Yuhir0/Eclipse/blob/master/LinterInstallation01.png?raw=true)
+
+![Second Step](https://github.com/Yuhir0/Eclipse/blob/master/LinterInstallation02.png?raw=true)
+
+![Third Step](https://github.com/Yuhir0/Eclipse/blob/master/LinterInstallation03.png?raw=true)
+
+![Fourth Step](https://github.com/Yuhir0/Eclipse/blob/master/LinterInstallation04.png?raw=true)
+
