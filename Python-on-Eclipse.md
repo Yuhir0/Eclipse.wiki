@@ -15,4 +15,4 @@ Next, next, accept conditions, waiting.
 
 And now we can create and rune Python projects.
 
-[<-- Previus: Linter](https://github.com/Yuhir0/Eclipse/wiki/Linter) | [Next: How to add a GUI -->](https://github.com/Yuhir0/Eclipse/wiki/How-to-add-a-GUI)
+[<-- Previous: Linter](https://github.com/Yuhir0/Eclipse/wiki/Linter) | [Next: How to add a GUI -->](https://github.com/Yuhir0/Eclipse/wiki/How-to-add-a-GUI)
